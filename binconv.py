@@ -1,4 +1,4 @@
-no=float(input("Enter a decimal number"))
+no=float(input("Enter a decimal number "))
 temp=no
 binary = ""
 while no>0:
