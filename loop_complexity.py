@@ -1,4 +1,4 @@
-n=int(input("Enter any number"))
+n=int(input("Enter any number of ur choice "))
 for i in range(n):
      pass
 print(" n =", n, "steps=", n, "-> O(n) linear time")
