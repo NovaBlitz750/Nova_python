@@ -1,0 +1,6 @@
+print("Left shift with 1 doubles the number")
+print("Right shift with 1 halves the number")
+x=int(input("Enter a number "))
+y=int(input("Enter another number "))
+print("Left shift:",x,"<<",y," = ",x<<y)
+print("Right shift:",x,">>",y," = ",x>>y)

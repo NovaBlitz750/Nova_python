@@ -1,0 +1,6 @@
+print("XOR of 2 nos x^y<0 it gives the answer negative value.")
+print("Negative:",5^-9)
+print("Positive:",8^9)
+x=int(input("Enter a random number "))
+y=int(input("Enter another number "))
+print(x,"^",y," = ",x^y)
