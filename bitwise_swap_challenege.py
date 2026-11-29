@@ -1,0 +1,20 @@
+welcom=input("Welcom to the Bitwise Swap Challenge ")
+cn1=input("The first activity: Swapping 2 number values using XOR operator ")
+n1=int(input("Enter a random number "))
+n2=int(input("Enter another random number "))
+n1^=n2
+n2^=n1
+n1^=n2
+print("After : n1 = ",n1,"\n        n2 = ",n2)
+cn2=input("The 2nd activity: Using left shift and right shift to divide and multiply numbers ")
+n3=int(input("Enter a random number "))
+n4=int(input("Enter another random number "))
+print("Left shift:",n3,"<<",n4," = ",n3<<n4)
+print("Right shift:",n3,"<<",n4," = ",n3>>n4)
+cn3=input("The 3rd activity: Sign detection ")
+print("XOR of 2 nos x^y<0 it gives the answer negative value.")
+print("Negative:",5^-9)
+print("Positive:",8^9)
+x=int(input("Enter a random number "))
+y=int(input("Enter another number "))
+print(x,"^",y," = ",x^y)
