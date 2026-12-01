@@ -1,0 +1,6 @@
+input("A set with n elements has 2^n subsets ")
+print("3 elements 2^3 = ",2**3)
+print("Mask by 5 = ",bin(5)[2:],"\nThis selects position of 0 and 2")
+x=int(input("Enter a number: "))
+no=int(input("How many subsets do "+ str(x) +" elements have "))
+print("Element subsets:",2**x,"Your guess: ",no)
