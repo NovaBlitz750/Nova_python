@@ -26,15 +26,16 @@ def cal():
                 pass
     else:
         print("Please enter numerator and denominator as positive numbers ")
-print("PRØBΛBILITY TESTER")
-porc=input("Would u like to run simulations for the pirate token or custom simulations? 1: Pirate token 2:Custom ")
-if porc=="1":
-    no1=1
-    no2=137500
-    no3=int(input("Enter the number of simulations "))
-    print(f"Simulating for {no1} out of {no2}, {no3} times...")
-    cal()
+while True:
+    print("PRØBΛBILITY TESTER")
+    porc=input("Would u like to run simulations for the pirate token or custom simulations? 1: Pirate token 2:Custom ")
+    if porc=="1":
+        no1=1
+        no2=137500
+        no3=int(input("Enter the number of simulations "))
+        print(f"Simulating for {no1} out of {no2}, {no3} times...")
+        cal()
     
-    print(f"Successful simulations: {res}")
-else: 
-    main()
+        print(f"Successful simulations: {res}")
+    else: 
+        main()
