@@ -1,4 +1,11 @@
 import random
+import time
+
+def sp(text, delay=0.05):
+    for character in text:
+        print(character, end='', flush=True)
+        time.sleep(delay)
+    print()
 score=0
 score2=0
 score3=0
@@ -36,7 +43,7 @@ elif no==2:
                 ladders=[random.randint(10,80) for _ in range(5)]
                 if score in snakes:
                     score-=snakeloss
-                    print("A snake caught you! P1 score is now", score)
+                    sp("A snake caught you! P1 score is now", score)
                     print("P1 score=", score)
                     print("P2 score=", score2)
                 elif score in ladders:
@@ -54,7 +61,7 @@ elif no==2:
         if roll2=="R" or "r":
             if score2 in snakes:
                     score2-=snakeloss
-                    print("A snake caught you! P2 score is now", score2)
+                    sp("A snake caught you! P2 score is now", score2)
                     print("P1 score=", score)
                     print("P2 score=", score2)
             elif score2 in ladders:
