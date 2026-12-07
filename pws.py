@@ -5,6 +5,7 @@ def slow_print(text, delay=0.08):
         print(character, end='', flush=True)
         time.sleep(delay)
     print()
+alex_tpw="bulN9s1a"
 joshua_npw="bRodi6#a"
 kace_ipw="latHra#4"
 leon_nguyenpw="Dryn9r!a"
@@ -20,5 +21,7 @@ elif name=="Charlie":
     slow_print(charlie_waswopw)
 elif name=="Yusuf":
     slow_print("Stfu fucking dumbass, ur not Yusuf")
+elif name=="Alex":
+    slow_print(alex_tpw)
 else:
     slow_print("Enter a valid name")
